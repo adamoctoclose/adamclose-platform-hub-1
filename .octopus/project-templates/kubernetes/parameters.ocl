@@ -1,0 +1,7 @@
+parameter "targert" {
+    display_settings = {
+        Octopus.ControlType = "TargetTags"
+    }
+    help_text = ""
+    label = ""
+}
